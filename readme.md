@@ -267,6 +267,7 @@ User.es_where({}).select(:id).limit(3).load.collections
 
 User.es_where({}).select(:id).limit(3).offset(2).load.collections
  => [{"id"=>3}, {"id"=>4}, {"id"=>5}]
+```
 
 ### *_like, *_between, *_gt, *_lt, *_gte, *_lte
 ```ruby
